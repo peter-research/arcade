@@ -36,7 +36,7 @@ export {
 }
 
 /** Collision box as a fraction of the drawn length and width (the bodywork has rounded corners). */
-const INSET = 0.48
+const INSET = 0.65  // tightened for stricter hitboxes (was 0.48)
 
 export function carHalf(v: Vehicle): [number, number] {
   return [v.length * INSET, v.width * INSET]
